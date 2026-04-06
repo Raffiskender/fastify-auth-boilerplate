@@ -1,0 +1,59 @@
+# Node
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build
+
+dist/
+build/
+
+# TypeScript
+
+*.tsbuildinfo
+
+# Env files
+
+.env
+.env.*
+!.env.example
+
+# Prisma
+
+prisma/migrations/
+
+# (optionnel : garde-les si tu veux versionner tes migrations)
+
+# Logs
+
+logs/
+*.log
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# IDE
+
+.vscode/
+.idea/
+
+# Docker
+
+docker-compose.override.yml
+
+# Misc
+
+coverage/
+.tmp/
+.cache/
+
+/src/generated/prisma
+
+/src/generated/prisma
+
+/src/generated/prisma
